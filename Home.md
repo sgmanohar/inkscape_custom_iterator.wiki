@@ -16,9 +16,9 @@ It has two components:
 </LI></OL>
 
 
-# Instructions
+## Instructions
 Unzip the files into your Inkscape "share/extensions" folder. On windows this is something like "C:\Program Files\Inkscape\share\extensions". On Linux, it is something like "/usr/share/inkscape/share/extensions". When you start Inkscape, Go to "Extensions/Sanjay/Custom Iterator".
-# Example
+## Example
      for i in p:
        if len(i)>1: 
          i[1][1]+=x*sin(i[1][0]/10.)
@@ -33,11 +33,11 @@ To use this, delete the "XPath" field in the dialog, and select an object. This 
 
 This starts off with the selected item, makes a duplicate, and rotates it 20 degrees around the origin. It does this 18 times. 
 
-#using XPath
+## using XPath
 
 I've given a few examples of how to use XPath to do 'and', 'not', 'intersection' searches. It is quite powerful but not intuitive. If you're not familiar with XPath, you can do all of those things from within the python commands. The XPath requires namespaces on every tag, so you can use the original "svg:" namespace or the abbreviation "s:". 
 
-<BR><BR> 
+## What sort of code can I write?
 The 5 lines of python are concatenated into a short script. You can actually have more lines if you use "\n" in your scripts and turn on "process escapes in python command". You can toggle each line on and off, to switch individual commands. 
 <UL><LI>
 If "Skip over errors" is selected, then it will execute your code on each node, committing only those nodes which didn't give an error. If it is not selected, then the script stops, displays the error, and does not commit any changes.
@@ -56,19 +56,15 @@ You have access to all functions in
  </LI><LI> Additionally, 'self' is defined (with properties such as 'selected', 'current_layer', 'view_center', 'document', 'original_document'). 
  </LI><LI> You can also use "print" commands for debugging, since stdout is mapped to the error dialog that pops up after the script completes. 
  </LI></UL>
-Some examples of these commands are given under "Commands".
+Some further examples of these commands are given under "Commands".
 <BR><BR>
 So, it's basically quite a lot more powerful than the built-in find/replace tool. And quicker than writing your own extension. 
 There is brief documentation in the dialog box. 
 <BR><BR>
 <h3><a href='http://www.smanohar.com/inkscape.php'> Download from www.smanohar.com </a></h3>
-Sanjay Manohar 2014 - free to use.
-<br>
+Sanjay Manohar 2014
 
-<image src="sanjay_custom_iterator.png">
-<h3>
-Known issues:
-</h3>
+##Known issues:
 <ol><li>
  Inkscape 48.3 seems to break in Ubuntu, but works well on Windows; 48.4 should be fine.
 </li><li>
