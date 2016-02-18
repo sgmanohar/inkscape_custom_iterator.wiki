@@ -7,7 +7,7 @@ It's designed for users who are also programmers. It's useful for minor automati
 It allows running very short Python script fragments on the fly.
 It works by calling "exec()" on your line of code, with a variable "n" set to the current node.
 
-<BR><BR>
+<BR>
 It has two components: 
 <OL><LI>
  an XPATH query, which iterates over a set of objects (or iterate over the current selection)
