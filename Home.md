@@ -62,3 +62,19 @@ Known issues:
 </li></ol>
  
 </HTML>
+# Instructions
+Unzip the files into your Inkscape "share/extensions" folder. On windows this is something like "C:\Program Files\Inkscape\share\extensions". On Linux, it is something like "/usr/share/inkscape/share/extensions". When you start Inkscape, Go to "Extensions/Sanjay/Custom Iterator".
+# Example
+     for i in p:
+       if len(i)>1: 
+         i[1][1]+=x*sin(i[1][0]/10.)
+
+To use this, delete the "XPath" field in the dialog, and select an object. This makes the variable `n` refer to the selected object. Check the box "Process paths" (which creates the `p` variable, parsing the nodes of the selected path into a python array). Enter each line in a separate code field, with indents as spaces at the start of the field. The `for` loop iterates over the control points in each path, and for points which have coordinates, it disturbs the y-coordinate by a sine wave dependent upon the x-coordinate.
+
+     c=n
+     for i in range(18):
+       c=copy.deepcopy(c)
+       applyTransformToNode(parseTransform('rotate(20)'),c)
+       self.current_layer.append(c)
+
+This starts off with the selected item, makes a duplicate, and rotates it 20 degrees around the origin. It does this 18 times. 
